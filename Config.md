@@ -15,5 +15,5 @@ If no path is returned after the `which`, you have to install Grunt globally thr
 
 If you experience the following error and you believe you have grunt installed, it's path is correct and it runs from the command line, then try uninstalling grunt-runner, close Atom, and reinstall. 
 
-`Uncaught BufferedProcessError: Failed to spawn command `grunt`. Make sure `grunt` is installed and on your PATH`
+`Uncaught BufferedProcessError: Failed to spawn command grunt. Make sure grunt is installed and on your PATH`
 
