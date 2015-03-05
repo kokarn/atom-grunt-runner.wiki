@@ -30,3 +30,4 @@ To the file:
 Note: replace "/usr/local/bin" with your actual PATH
 
 https://github.com/AtomLinter/Linter/issues/150
+https://github.com/AtomLinter/Linter/issues/550
