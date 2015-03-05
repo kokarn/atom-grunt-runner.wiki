@@ -7,9 +7,9 @@ Find where grunt is in the Terminal:
 
 Add `/usr/local/bin` to Grunt Paths in the grunt-runner settings.
 
----
-
 If no path is returned after the `which`, you have to install Grunt globally through [npm](http://nodejs.org/)
+
+---
 
 #### Troubleshooting For Yosemite (OS X 10.10)
 
